@@ -9,5 +9,3 @@
 <p></p>
     <p>If you want more information about the plugin and more things, I recommend you check out the other pages! The other pages take a more deep dive into the plugin, and its development. Thank you for your time, and enjoy GenesisMC!</p>
     <p>-Have a lovely day, PurpleWolfMC</p>
-
-              </div>
