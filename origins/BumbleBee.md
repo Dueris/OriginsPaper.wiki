@@ -10,4 +10,4 @@
 ---
 ### Negative
 ![Fragile](Fragile.md)
-![Sleepy Bee](<Sleepy Bee.md>)
+![Sleepy_Bee](Sleepy_Bee.md)

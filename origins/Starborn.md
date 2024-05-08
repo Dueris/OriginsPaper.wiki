@@ -3,13 +3,13 @@
 ---
 
 ### Positive
-![Speedy Star](<Speedy Star.md>)
-![Shooting Star](<Shooting Star.md>)
-![Born From the Stars](<Born From the Stars.md>)
+![Speedy_Star](Speedy_Star.md)
+![Shooting_Star](Shooting_Star.md)
+![Born_From_the_Stars](Born_From_the_Stars.md)
 
 ---
 ### Negative
 ![Supernova](Supernova.md)
-![Cold Vacuum](<Cold Vacuum.md>)
+![Cold_Vacuum](Cold_Vacuum.md)
 ![Starwatcher](Starwatcher.md)
 ![Nonviolent](Nonviolent.md)

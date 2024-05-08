@@ -3,12 +3,12 @@
 ---
 
 ### Positive
-![Carrier of Echos](<Carrier of Echos.md>)
-![Amongst Your People](<Amongst Your People.md>)
-![Sturdy Skin](<Sturdy Skin.md>)
+![Carrier_of_Echos](Carrier_of_Echos.md)
+![Amongst-Your-People](Amongst_Your_People.md)
+![Sturdy_Skin](Sturdy_Skin.md)
 
 ---
 ### Negative
-![Decaying Essence](<Decaying Essence.md>)
-![Afraid of the Light](<Afraid of the Light.md>)
+![Decaying_Essence](Decaying_Essence.md)
+![Afraid-of-the-Light](Afraid_of_the_Light.md)
 ![Photoallergic](Photoallergic.md)

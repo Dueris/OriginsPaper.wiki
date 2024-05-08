@@ -4,7 +4,7 @@
 
 ### Positive
 ![Climbing](Climbing.md)
-![Master of Webs](<Master of Webs.md>)
+![Master_of_Webs](Master_of_Webs.md)
 
 ---
 ### Negative

@@ -4,12 +4,12 @@
 
 ### Positive
 ![Acrobatics](Acrobatics.md)
-![Strong Ankles](<Strong Ankles.md>)
-![Velvet Paws](<Velvet Paws.md>)
-![Catlike Appearance](<Catlike Appearance.md>)
+![Strong_Ankles](Strong_Ankles.md)
+![Velvet_Paws](Velvet_Paws.md)
+![Catlike_Appearance](Catlike_Appearance.md)
 ![Nocturnal](Nocturnal.md)
 
 ---
 ### Negative
-![Nine Lives](<Nine Lives.md>)
-![Weak Arms](<Weak Arms.md>)
+![Nine_Lives](Nine_Lives.md)
+![Weak_Arms](Weak_Arms.md)

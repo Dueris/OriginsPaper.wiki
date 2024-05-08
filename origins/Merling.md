@@ -3,10 +3,10 @@
 ---
 
 ### Positive
-![Wet Eyes](<Wet Eyes.md>)
-![Aqua Affinity](<Aqua Affinity.md>)
+![Wet_Eyes](Wet_Eyes.md)
+![Aqua-Affinity](Aqua-Affinity.md)
 ![Fins](Fins.md)
-![Like Water](<Like Water.md>)
+![Like_Water](Like_Water.md)
 
 ---
 ### Negative

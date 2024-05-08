@@ -3,8 +3,8 @@
 ---
 
 ### Positive
-![Big Leap](<Big Leap.md>)
-![Strong Hopper](<Strong Hopper.md>)
+![Big_Leap](Big_Leap.md)
+![Strong_Hopper](Strong_Hopper.md)
 ![Acrobatics](Acrobatics.md)
 ![Delicious](Delicious.md)
 

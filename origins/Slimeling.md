@@ -3,11 +3,11 @@
 ---
 
 ### Positive
-![Strong Hopper](<Strong Hopper.md>)
+![Strong_Hopper](Strong_Hopper.md)
 ![Acrobatics](Acrobatics.md)
-![Boing Boing](<Boing Boing.md>)
-![Slimy Skin](<Slimy Skin.md>)
+![Boing-Boing](Boing_Boing.md)
+![Slimy_Skin](Slimy_Skin.md)
 
 ---
 ### Negative
-![Melting Skin](<Melting Skin.md>)
+![Melting_Skin](Melting_Skin.md)

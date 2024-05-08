@@ -3,11 +3,11 @@
 ---
 
 ### Positive
-![Fire Immunity](<Fire Immunity.md>)
-![Burning Wrath](<Burning Wrath.md>)
+![Fire_Immunity](Fire_Immunity.md)
+![Burning_Wrath](Burning_Wrath.md)
 ![Hotblooded](Hotblooded.md)
 
 ---
 ### Negative
-![Nether Inhabitant](<Nether Inhabitant.md>)
+![Nether_Inhabitant](Nether_Inhabitant.md)
 ![Hydrophobia](Hydrophobia.md)

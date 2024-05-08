@@ -3,12 +3,12 @@
 ---
 
 ### Positive
-![Phantom Form](<Phantom Form.md>)
+![Phantom_Form](Phantom_Form.md)
 ![Phasing](Phasing.md)
 ![Invisibility](Invisibility.md)
 
 ---
 ### Negative
 ![Photoallergic](Photoallergic.md)
-![Fast Metabolism](<Fast Metabolism.md>)
+![Fast_Metabolism](Fast_Metabolism.md)
 ![Fragile](Fragile.md)

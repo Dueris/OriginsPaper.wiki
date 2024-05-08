@@ -5,10 +5,10 @@
 ### Positive
 ![BOOOM](BOOOM.md)
 ![Charged](Charged.md)
-![Blast Resistant](<Blast Resistant.md>)
+![Blast-Resistant](Blast_Resistant.md)
 ![Sprint](Sprint.md)
 
 ---
 ### Negative
-![Unstable Entity](<Unstable Entity.md>)
+![Unstable_Entity](Unstable_Entity.md)
 ![Slower](Slower.md)
