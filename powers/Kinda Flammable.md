@@ -1,0 +1,1 @@
+You burn easily, you take extra fire damage, and you have half health

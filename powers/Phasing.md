@@ -1,0 +1,1 @@
+While phantomized, you can walk through solid material, except Obsidian

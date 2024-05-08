@@ -1,0 +1,1 @@
+You can shoot a star beam to deal 10 damage with a 6 second cooldown.

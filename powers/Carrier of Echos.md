@@ -1,0 +1,1 @@
+You can emit a sonic boom every 60 seconds, only if you have enough energy to sprint

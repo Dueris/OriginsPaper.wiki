@@ -1,0 +1,1 @@
+You deal substantially more damage while in Elytra Flight

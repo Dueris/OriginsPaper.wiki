@@ -1,0 +1,1 @@
+Every 30 seconds you can sprint for 15 seconds unless your in a thunderstorm

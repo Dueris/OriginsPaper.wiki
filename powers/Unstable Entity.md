@@ -1,0 +1,1 @@
+Upon being hit, you have a 20% chance of getting poisoned.

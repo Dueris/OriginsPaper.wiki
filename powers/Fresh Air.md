@@ -1,0 +1,1 @@
+When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air

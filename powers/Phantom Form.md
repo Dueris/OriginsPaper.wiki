@@ -1,0 +1,1 @@
+You can switch between human and phantom form at will, but only while you are saturated enough to sprint

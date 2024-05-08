@@ -1,0 +1,1 @@
+When on fire, you deal additional damage with your attacks

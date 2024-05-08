@@ -1,0 +1,1 @@
+You cannot wear any heavy armour (armour with protection values higher than chain mail)

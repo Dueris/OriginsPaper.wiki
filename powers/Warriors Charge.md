@@ -1,0 +1,1 @@
+Every 30 seconds you can dash forward with great speed

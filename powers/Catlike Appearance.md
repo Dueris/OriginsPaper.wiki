@@ -1,0 +1,1 @@
+Creepers are scared of you and will only explode if you attack them first

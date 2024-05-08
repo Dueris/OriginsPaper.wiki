@@ -1,0 +1,1 @@
+You take 2x wither damage.

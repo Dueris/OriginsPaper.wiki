@@ -1,0 +1,1 @@
+You just love to watch the stars, and when not exposed to them you get a little sad and will move a bit slower.

@@ -1,0 +1,1 @@
+Even without wearing armour, your skin provides natural protection

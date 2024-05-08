@@ -1,0 +1,1 @@
+You deal extra damage with axes.

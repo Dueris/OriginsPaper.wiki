@@ -1,0 +1,1 @@
+You bounce on every block as if it were a slime block
