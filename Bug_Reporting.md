@@ -4,13 +4,9 @@
 
 Do not report any bugs in Genesis to the origins mod, as any issues are **entirely** with Genesis.
 
-
-
 ## Before reporting
 
-Before reporting an issue, please ensure that you're on the latest version of Genesis (see [download](Download.md)), either from Modrinth or ideally, GitHub. Versions other than the latest version **are not** supported.
-
-
+Before reporting an issue, please ensure that you're on the latest version of Genesis (see [download](Download)), either from Modrinth or ideally, GitHub. Versions other than the latest version **are not** supported.
 
 ## How to report
 

@@ -4,9 +4,7 @@ Genesis a port of the [origins mod](https://modrinth.com/mod/origins) onto [Pape
 
 Content:
 
-- [Downloading](Download.md)
-- [FAQs](Frequently_Asked_Questions.md)
-- [Origins](Origins.md)
-- [Reporting bugs](Bug_Reporting.md)
-
-
+- [Downloading](Download)
+- [FAQs](Frequently_Asked_Questions)
+- [Origins](Origins)
+- [Reporting bugs](Bug_Reporting)
