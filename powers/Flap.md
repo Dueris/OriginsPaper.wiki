@@ -1,1 +1,0 @@
-Double tap space bar to jump while in air to fly

@@ -1,1 +1,0 @@
-In the great abyss of space, violence is uncommon if you even come across someone in the first place, this results in you having a small chance to be immobilised upon taking damage.

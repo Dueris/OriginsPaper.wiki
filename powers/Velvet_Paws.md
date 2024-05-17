@@ -1,1 +1,0 @@
-Your footsteps don't cause any vibrations which could otherwise be picked up by nearby lifeforms

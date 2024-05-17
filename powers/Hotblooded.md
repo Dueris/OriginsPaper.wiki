@@ -1,1 +1,0 @@
-Due to your hot body, venom's burn up, making you immune to poison and hunger status effects

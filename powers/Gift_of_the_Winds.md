@@ -1,1 +1,0 @@
-Every 30 seconds you are able to launch about 20 blocks up into the air

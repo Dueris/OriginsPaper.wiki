@@ -1,1 +1,0 @@
-You have a mysterious sparkle, and glow in the dark.

@@ -1,1 +1,0 @@
-Being somewhere with a low ceiling for too long will weaken you and make you slower

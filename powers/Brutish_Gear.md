@@ -1,1 +1,0 @@
-You are accustomed to the gear of the nether (You can only wear gold, stone, leather, and netherite tools/weapons/armour)

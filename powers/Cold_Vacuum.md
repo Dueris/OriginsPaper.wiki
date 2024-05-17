@@ -1,1 +1,0 @@
-You are used to the cold environment of space so fire isn't exactly something you're used to, this results in taking double damage from all fire-related sources.

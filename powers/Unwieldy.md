@@ -1,1 +1,0 @@
-The way your hands are formed provide no way of holding a shield upright

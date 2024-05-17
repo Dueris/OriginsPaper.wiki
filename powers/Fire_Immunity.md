@@ -1,1 +1,0 @@
-You are immune to all types of fire damage

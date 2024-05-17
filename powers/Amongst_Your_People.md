@@ -1,1 +1,0 @@
-You get buffs while near sculk blocks

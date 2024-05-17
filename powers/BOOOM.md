@@ -1,1 +1,0 @@
-You can explode at will by holding shift, toggleable with keybind.

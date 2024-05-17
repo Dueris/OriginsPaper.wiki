@@ -1,1 +1,0 @@
-You have 1 less heart of health than humans

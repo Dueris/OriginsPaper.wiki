@@ -1,1 +1,0 @@
-You exhaust much quicker than others, thus requiring you to eat more

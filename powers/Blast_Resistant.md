@@ -1,1 +1,0 @@
-You take 80% less blast/explosion damage

@@ -1,1 +1,0 @@
-You have the green skin of a slime

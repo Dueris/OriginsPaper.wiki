@@ -1,1 +1,0 @@
-While phantomized, you are invisible

@@ -1,1 +1,0 @@
-You may break blocks underwater as others do on land

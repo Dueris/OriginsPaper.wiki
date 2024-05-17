@@ -1,1 +1,0 @@
-During thunderstorms, you are significantly stronger

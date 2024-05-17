@@ -1,1 +1,0 @@
-You have a stronger skin than most, you get 2 more armour bars, but zombify in the overworld

@@ -1,1 +1,0 @@
-You have increased chances of getting treasure loot, and villagers will lower their prices for you

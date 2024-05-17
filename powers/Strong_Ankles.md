@@ -1,1 +1,0 @@
-You are able to jump higher by jumping while sprinting

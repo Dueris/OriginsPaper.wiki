@@ -1,1 +1,0 @@
-You are one of the pigmen, they will not attack you unless provoked.

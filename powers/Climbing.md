@@ -1,1 +1,0 @@
-You are able to climb up any kind of wall, just not ladders

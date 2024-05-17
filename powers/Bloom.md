@@ -1,1 +1,0 @@
-You gain regeneration when near flowers but you can only eat honey and fruit

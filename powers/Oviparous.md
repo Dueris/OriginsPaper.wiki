@@ -1,1 +1,0 @@
-Whenever you wake up in the morning, you will lay an egg

@@ -1,1 +1,0 @@
-You are strong enough to break natural stones without using a pickaxe

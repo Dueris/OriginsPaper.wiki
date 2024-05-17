@@ -1,1 +1,0 @@
-Upon hitting an entity, they have a 35% chance of being poisoned

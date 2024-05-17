@@ -1,1 +1,0 @@
-You have access to an additional 9 slots of inventory, which keep the items on death

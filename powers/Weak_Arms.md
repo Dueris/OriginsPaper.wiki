@@ -1,1 +1,0 @@
-When not under the effect of a strength potion, you can only mine natural stone if there are at most 2 other natural stone blocks adjacent to it

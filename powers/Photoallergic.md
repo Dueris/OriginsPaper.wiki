@@ -1,1 +1,0 @@
-You begin to burn in daylight if you are not invisible

@@ -1,1 +1,0 @@
-Your natural spawn will be in the Nether

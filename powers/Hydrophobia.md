@@ -1,1 +1,0 @@
-You receive damage over time while in contact with water

@@ -1,1 +1,0 @@
-You may drop a rabbit's foot when hit

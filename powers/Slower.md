@@ -1,1 +1,0 @@
-You are slower than the normal human
