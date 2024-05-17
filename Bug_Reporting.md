@@ -2,7 +2,7 @@
 
 ## Report bugs to Genesis
 
-Do not report any bugs in Genesis to the origins mod, as any issues are **entirely**[^1] with Genesis.
+Do not report any bugs in Genesis to the origins mod, as any issues are **entirely**[$^1$](#1) with Genesis.
 
 ## Before reporting
 
@@ -18,4 +18,6 @@ Or if you are more techy, you can open [an issue on GitHub](https://github.com/D
 
 
 
-[^1]: *almost* entirely with genesis. Do still report bugs to us first though.
+###### 1
+
+*Almost* entirely with genesis. Do still report bugs to us first though.
