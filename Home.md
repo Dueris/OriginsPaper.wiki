@@ -1,6 +1,7 @@
 # Genesis MC
 
-Genesis a port of the [origins mod](https://modrinth.com/mod/origins) onto [PaperMc](https://papermc.io/), including custom origin support!  
+Genesis is a full port of the [origins mod](https://modrinth.com/mod/origins) onto [PaperMc](https://papermc.io/), staring custom origin support!
+<br>
 
 Content:
 
