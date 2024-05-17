@@ -2,7 +2,7 @@
 
 ## Report bugs to Genesis
 
-Do not report any bugs in Genesis to the origins mod, as any issues are **entirely**[$^1$](#1) with Genesis.
+Do not report any bugs in Genesis to the origins mod, as any issues are **entirely**[1](#1) with Genesis.
 
 ## Before reporting
 
@@ -16,7 +16,7 @@ You can join the [discord](https://discord.com/invite/RKmQnU6SRt) and ping `@Due
 
 Or if you are more techy, you can open [an issue on GitHub](https://github.com/Dueris/GenesisMC/issues).
 
-
+---
 
 ###### 1
 
