@@ -8,7 +8,7 @@ Put the origin in `./world/datapacks` & it will just work!
 
 There are many places to find custom origins.  
 
-The most plentiful place would be the [Origins discord server](https://discord.gg/VdGgwXwWNa), but any found elsewhere on the internet should work. **However**, Genesis **does not** guarantee support for origins made in past versions of the origins mod, due to changes with how custom origins were made.
+The most plentiful place would be the [Origins discord server](https://discord.gg/VdGgwXwWNa), but any found elsewhere on the internet should work.[1](#1)
 
 ### Does Genesis work with custom origins from the mod
 
@@ -21,3 +21,9 @@ Sadly, this is a problem with [GeyserMC](https://geysermc.org/), not with Genesi
 ### When i change origin my hearts keep going down
 
 This is a known issue with a really simple fix. Simply, leave & rejoin.
+
+---
+
+###### 1
+
+Genesis only supports origins made in & after 1.20.2 (specifically Apoli 2.11.11 & up).
