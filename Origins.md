@@ -24,7 +24,7 @@ Impact : 🔴🔴🔴
 These friendly fairies love the sweet sounds of music, and a yummy cookie :).
 #### Powers:
 **Little Fairy** : You have small wings, you can fly and float, but are 40% smaller than a normal human  
-**Treasure Finder** : You have increased chances of getting treasure loot, and villagers will lower their prices for you  
+**Treasure Finder** : You have increased chances of getting treasure loot  
 **Fragile** : You have 3 less hearts of health than humans  
 **Vegetarian** : You can't digest any meat  
 **Bioluminescent** : You have a mysterious sparkle, and glow in the dark.  
